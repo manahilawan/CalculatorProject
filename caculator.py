@@ -9,6 +9,7 @@ print("2. Subtract")
 print("3. Multiply")
 print("4. Divide")
 print("5. Power (x^y)")
+print("6. Modulus(%)")
 
 choice = input("Enter choice (1-4): ")
 
@@ -28,6 +29,8 @@ elif choice == "4":
         print("Cannot divide by zero")
 elif choice == "5":
     print("Result:", num1 ** num2)
+elif choice == "6":
+    print("Result:" , num1 % num2)
 
 else:
     print("Invalid choice")
